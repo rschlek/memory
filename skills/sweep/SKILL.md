@@ -1,12 +1,11 @@
 ---
 name: sweep
 description: >-
-  Seal the current session before its context is lost, at close or before a
-  compaction: retain durable knowledge not yet in memory, write in-flight state
-  to files, and give the all-clear. Use when the user says "sweep",
-  "checkpoint", "let's wrap", "save what we did", "am I safe to compact?", or
-  "anything to save before I go?". Not for handing work to another agent or
-  session, and not for saving one specific item (remember).
+  Saves what this session learned before its context is lost: knowledge to
+  memory, work in progress to files, then the all-clear. Use when the user says
+  "sweep", "checkpoint", "let's wrap", "save what we did", "am I safe to
+  compact?" or "anything to save before I go?". Not for handing work to another
+  agent or session, or for saving one item (remember).
 ---
 
 # Sweep
