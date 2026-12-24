@@ -1,14 +1,12 @@
 ---
 name: situate
 description: >-
-  Load what memory already holds about a project, problem, or person before
-  resuming work on it, and hand back one situation brief so a fresh session
-  picks up where the last one left off. Use when a session starts on an
-  ongoing project, service, or person (self-invoke, unprompted), or when the
-  user says "situate yourself", "get up to speed on X", "where did we leave X",
-  "what do we already know about X", or "catch me up on X". Not for a quick
-  lookup of one fact (use the recall tool), for saving something (remember),
-  or for researching a new topic (learn).
+  Loads what memory already holds about a project, problem or person into one
+  situation brief. Use unprompted when a session starts on ongoing work, or when
+  the user says "situate yourself", "get up to speed on X", "where did we leave
+  X", "what do we already know about X" or "catch me up on X". Not for looking
+  up one fact (the recall tool), saving something (remember) or researching a
+  new topic (learn).
 ---
 
 # Situate

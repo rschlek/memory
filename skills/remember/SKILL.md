@@ -1,13 +1,12 @@
 ---
 name: remember
 description: >-
-  Save something to the user's long-term memory bank with its source: a fact
-  the user states, a decision, or a document they hand over (meeting
-  transcript, PDF, image, pasted report). Invoking it is the decision to
-  remember; no per-item approval. Use when the user says "remember that ...",
-  "remember this", "save this to memory", "add this to my memory", "log this",
-  or "capture this transcript". Not for researching a topic (learn), for
-  sealing a whole session (sweep), or for tasks and to-dos.
+  Saves one thing to the user's long-term memory bank with its source: a stated
+  fact, a decision, or a document they hand over (transcript, PDF, image,
+  report). Use when the user says "remember that ...", "remember this", "save
+  this to memory", "add this to my memory", "log this" or "capture this
+  transcript". Not for researching a topic (learn), saving a whole session
+  (sweep), or tasks and to-dos.
 ---
 
 # Remember
@@ -16,6 +15,8 @@ Paths below are relative to this skill's directory. Read
 `../../references/capture-criteria.md` first; it defines the text, the date,
 the provenance, the `retain` call, and how to confirm it. If the memory tools
 are not available, stop and say so before doing any work.
+
+Invoking this skill is the approval to retain; do not ask item by item.
 
 ## A stated fact or decision
 
